@@ -1,1 +1,5 @@
-# File-Directory-Structure-Simiulator
+|-- root
+  |-- Documents
+    |-- resume.pdf
+  |-- Pictures
+    |-- image.png
